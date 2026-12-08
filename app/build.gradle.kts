@@ -4,23 +4,23 @@ plugins {
 }
 
 android {
-    namespace = "com.lynx.yemenbuild"
+    namespace = "com.lynx.aiyemen"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.lynx.yemenbuild"
+        applicationId = "com.lynx.aiyemen"
         minSdk = 24
         targetSdk = 34
-        versionCode = 5
-        versionName = "1.4.0-Pro"
+        versionCode = 12
+        versionName = "2.5.1-DocsVerified"
     }
 
     signingConfigs {
-        create("yemenbuild") {
-            storeFile = file("yemenbuild.keystore")
-            storePassword = "yemen_build_keystore_2026"
-            keyAlias = "yb_key"
-            keyPassword = "yemen_build_keystore_2026"
+        create("aiyemen") {
+            storeFile = file("aiyemen.keystore")
+            storePassword = "ai_yemen_keystore_2026"
+            keyAlias = "aiyemen_key"
+            keyPassword = "ai_yemen_keystore_2026"
             enableV1Signing = true
             enableV2Signing = true
         }
@@ -28,11 +28,11 @@ android {
 
     buildTypes {
         getByName("debug") {
-            signingConfig = signingConfigs.getByName("yemenbuild")
+            signingConfig = signingConfigs.getByName("aiyemen")
         }
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("yemenbuild")
+            signingConfig = signingConfigs.getByName("aiyemen")
         }
     }
 
@@ -58,6 +58,4 @@ dependencies {
     implementation("androidx.recyclerview:recyclerview:1.3.2")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
-    implementation("com.squareup.okhttp3:okhttp-dnsoverhttps:4.12.0")
 }
