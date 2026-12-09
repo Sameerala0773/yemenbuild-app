@@ -4,23 +4,23 @@ plugins {
 }
 
 android {
-    namespace = "com.lynx.aiyemen"
+    namespace = "com.lynx.yemenbuild"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.lynx.aiyemen"
+        applicationId = "com.lynx.yemenbuild"
         minSdk = 24
         targetSdk = 34
         versionCode = 12
-        versionName = "2.5.1-DocsVerified"
+        versionName = "1.6.3-ProUI"
     }
 
     signingConfigs {
-        create("aiyemen") {
-            storeFile = file("aiyemen.keystore")
-            storePassword = "ai_yemen_keystore_2026"
-            keyAlias = "aiyemen_key"
-            keyPassword = "ai_yemen_keystore_2026"
+        create("yemenbuild") {
+            storeFile = file("yemenbuild.keystore")
+            storePassword = "yemen_build_keystore_2026"
+            keyAlias = "yb_key"
+            keyPassword = "yemen_build_keystore_2026"
             enableV1Signing = true
             enableV2Signing = true
         }
@@ -28,11 +28,11 @@ android {
 
     buildTypes {
         getByName("debug") {
-            signingConfig = signingConfigs.getByName("aiyemen")
+            signingConfig = signingConfigs.getByName("yemenbuild")
         }
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("aiyemen")
+            signingConfig = signingConfigs.getByName("yemenbuild")
         }
     }
 

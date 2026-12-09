@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AI Yemen</string>
-    <string name="shortcut_chat">محادثة AI</string>
+    <string name="app_name">YemenBuild</string>
 </resources>
